@@ -1,0 +1,86 @@
+/* ==========================================================================
+   Obsidian Project Manager (OPM) - Priority, Telemetry & Progress Theme
+   Snippet: opm_theme.css
+   ========================================================================== */
+
+/* --- HTML5 Progress Bar Styling --- */
+progress {
+  accent-color: #3b82f6;
+  height: 10px;
+  border-radius: 6px;
+  overflow: hidden;
+  vertical-align: middle;
+  background-color: var(--background-modifier-border, #334155);
+  border: none;
+}
+
+progress::-webkit-progress-bar {
+  background-color: var(--background-modifier-border, #334155);
+  border-radius: 6px;
+}
+
+progress::-webkit-progress-value {
+  background: linear-gradient(90deg, #3b82f6 0%, #10b981 100%);
+  border-radius: 6px;
+  transition: width 0.3s ease;
+}
+
+progress::-moz-progress-bar {
+  background: linear-gradient(90deg, #3b82f6 0%, #10b981 100%);
+  border-radius: 6px;
+}
+
+/* --- Priority Color Coding for Tags & Indicators --- */
+/* High Priority: Red */
+.tag[href="#priority/high"],
+a.tag[href*="high"],
+.dataview tr:has(td:nth-child(3):contains("high")) td:nth-child(3) {
+  color: #ef4444 !important;
+  font-weight: 600;
+}
+
+/* Medium Priority: Amber / Orange */
+.tag[href="#priority/medium"],
+a.tag[href*="medium"],
+.dataview tr:has(td:nth-child(3):contains("medium")) td:nth-child(3) {
+  color: #f59e0b !important;
+  font-weight: 600;
+}
+
+/* Low Priority: Blue */
+.tag[href="#priority/low"],
+a.tag[href*="low"],
+.dataview tr:has(td:nth-child(3):contains("low")) td:nth-child(3) {
+  color: #3b82f6 !important;
+  font-weight: 600;
+}
+
+/* --- Task Priority Markers --- */
+.tasks-priority-highest,
+.tasks-priority-high {
+  color: #ef4444 !important;
+}
+
+.tasks-priority-medium {
+  color: #f59e0b !important;
+}
+
+.tasks-priority-low {
+  color: #3b82f6 !important;
+}
+
+/* --- Kanban Plugin Styling --- */
+.kanban-plugin__item-title {
+  font-family: inherit;
+}
+
+.kanban-plugin__item {
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.kanban-plugin__item:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.15);
+}
