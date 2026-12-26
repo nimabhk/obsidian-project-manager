@@ -277,12 +277,15 @@ This project is licensed under the **[PolyForm Noncommercial License 1.0.0](LICE
 ### Commercial & Enterprise Licensing
 - Organizations, businesses, and commercial entities using OPM within commercial workflows require a commercial license.
 - To acquire a commercial license or sponsor ongoing development:
-  - **Author:** Nima Badakhshan
+  - **Author:** Nima Behkar
+  - **Commercial Licensing:** [nimabehkar.ir](https://nimabehkar.ir)
   - **GitHub:** [@nimabhk](https://github.com/nimabhk)
   - **Sponsorship:** [GitHub Sponsors](https://github.com/sponsors/nimabhk)
+
+Required Notice: Copyright (c) 2026 Nima Behkar (https://nimabehkar.ir)
 
 ---
 
 <div align="center">
-Made with ❤️ by <a href="https://github.com/nimabhk">Nima Badakhshan</a>
+Made with ❤️ by <a href="https://nimabehkar.ir">Nima Behkar</a>
 </div>

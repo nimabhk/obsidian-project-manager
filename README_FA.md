@@ -275,12 +275,15 @@ obs-pm list --vault work
 ### استفاده تجاری و سازمانی
 - شرکت‌ها، استارتاپ‌ها، سازمان‌ها و تیم‌های تجاری برای استفاده از OPM در فرآیندهای تجاری نیازمند دریافت لایسنس تجاری هستند.
 - جهت دریافت لایسنس تجاری یا حمایت مالی از پروژه:
-  - **توسعه‌دهنده:** نیما بدخشان (Nima Badakhshan)
+  - **توسعه‌دهنده:** نیما بهکار (Nima Behkar)
+  - **دریافت لایسنس تجاری:** [nimabehkar.ir](https://nimabehkar.ir)
   - **گیت‌هاب:** [@nimabhk](https://github.com/nimabhk)
   - **اسپانسرشیپ:** [GitHub Sponsors](https://github.com/sponsors/nimabhk)
+
+Required Notice: Copyright (c) 2026 Nima Behkar (https://nimabehkar.ir)
 
 ---
 
 <div align="center">
-توسعه‌یافته با ❤️ توسط <a href="https://github.com/nimabhk">نیما بدخشان</a>
+توسعه‌یافته با ❤️ توسط <a href="https://nimabehkar.ir">نیما بهکار</a>
 </div>

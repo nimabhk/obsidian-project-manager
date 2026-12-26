@@ -8,9 +8,9 @@ version = "1.0.0"
 description = "The Offline-First, Agent-Native Project & Task Management Engine for Obsidian."
 readme = "README.md"
 authors = [
-    { name = "Nima Badakhshan" }
+    { name = "Nima Behkar" }
 ]
-license = { text = "PolyForm Noncommercial 1.0.0" }
+license = { text = "PolyForm-Noncommercial-1.0.0" }
 classifiers = [
     "Development Status :: 5 - Production/Stable",
     "Intended Audience :: Developers",
